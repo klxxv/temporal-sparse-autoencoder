@@ -14,10 +14,15 @@
 
 ## 复现目标
 
-1. ✅ 实现 T-SAE 架构（标准 SAE + 对比损失）
-2. ✅ 在 GPT-2 Small 上训练
-3. ✅ 解耦语义/句法特征评估
-4. ✅ 与基础 SAE 对比（L0、CE loss score、可解释性评分）
+**目标模型** (4个):
+1. **Llama 3** (8B) — Temporal SAE 训练 + Gemma 2 temporal weights 对比
+2. **Qwen 3** (8B) — 全新训练 Temporal SAE
+3. **DeepSeek V4** — 全新训练 Temporal SAE
+4. **Gemma 4** — Gemma 3 SAE + 对比损失适配
+
+1. ✅ 在 4 个模型上训练 T-SAE，对比语义/句法解耦效果
+2. ✅ 使用 Gemma 2 已有的 Temporal SAE 权重作为 baseline（`canrager/temporalSAEs`）
+3. ✅ 与标准 SAE 全面对比（L0、CE loss score、可解释性评分）
 
 ## 复现路线
 
